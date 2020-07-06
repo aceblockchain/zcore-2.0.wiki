@@ -28,3 +28,11 @@ ZCore pos mining statistics [click here](https://explorer.zcore.network/pos)
 ***
 
 ## ZCore Data Directory
+
+|     **O.S.**     |                      **ZCore Path**                     |
+|------------|---------------------------------------------------|
+| Windows XP   | C:\Documents and Settings\USER\Application Data\ZCR |
+| Windows 7+   | C:\Users\USER\AppData\Roaming\ZCR                   |
+| MacOS        | ~/Library/Application Support/ZCR/                  |
+| Linux (root) | /root/.zcr                                          |
+| Linux (user) | /home/USER/.zcr                                     |
